@@ -1,0 +1,38 @@
+{
+  "happy": {
+    "activities": ["Dance like you're in Hawkins! 💃", "Play a mini-game"],
+    "songs": [
+      {"name": "Running Up That Hill", "link": "https://open.spotify.com/track/3JZ4pnNtyxB6i9u31RjMHm"},
+      {"name": "Should I Stay or Should I Go", "link": "https://open.spotify.com/track/0u8b2HrqAgGZ7BBkzQfOZr"}
+    ],
+    "jokes": ["Why did Eleven cross the road? To get her Eggo! 🧇"],
+    "gif_query": "happy stranger things"
+  },
+  "sad": {
+    "activities": ["Take 5 deep breaths", "Watch Stranger Things scene clips"],
+    "songs": [
+      {"name": "Heroes", "link": "https://open.spotify.com/track/0gVZ5dO0XspWZK3wW2Qw3H"},
+      {"name": "Time After Time", "link": "https://open.spotify.com/track/4Jw2i1W3e6zC0hVt4V1YBk"}
+    ],
+    "jokes": ["Even the Demogorgon needs a hug sometimes!"],
+    "gif_query": "sad stranger things"
+  },
+  "stressed": {
+    "activities": ["Stretch your arms 5 times", "Drink a glass of water 💧"],
+    "songs": [
+      {"name": "Stranger Things Theme", "link": "https://open.spotify.com/track/7gD7NLq1ehwlyW5R7o3Uph"},
+      {"name": "Africa", "link": "https://open.spotify.com/track/1Gq0fI92nScOGgPBXgscdX"}
+    ],
+    "jokes": ["Feeling stressed? Imagine Hopper saying 'Stay out of trouble!' 😎"],
+    "gif_query": "stressed stranger things"
+  },
+  "bored": {
+    "activities": ["Solve a Hawkins mystery mini-quiz", "Draw your favorite character"],
+    "songs": [
+      {"name": "Every Breath You Take", "link": "https://open.spotify.com/track/3b2dPzFzI0smG8xd8vQ8Xy"},
+      {"name": "Should I Stay or Should I Go", "link": "https://open.spotify.com/track/0u8b2HrqAgGZ7BBkzQfOZr"}
+    ],
+    "jokes": ["Why doesn't Will play hide-and-seek in the Upside Down? He always loses!"],
+    "gif_query": "bored stranger things"
+  }
+}
